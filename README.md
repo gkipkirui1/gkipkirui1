@@ -30,6 +30,7 @@ Current focus:
 [![My Skills](https://skillicons.dev/icons?i=sklearn)](sklearn)
 [![My Skills](https://skillicons.dev/icons?i=sqlite)](sqlite)
 [![My Skills](https://skillicons.dev/icons?i=vscode)](vscode)
+[![My Skills]https://skillicons.dev/icons?i=linux)](linux)
 [![My Skills](https://skillicons.dev/icons?i=anaconda)](anaconda)
 
 ## Featured Areas

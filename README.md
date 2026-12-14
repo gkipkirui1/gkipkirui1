@@ -31,3 +31,50 @@ Current focus:
 [![My Skills](https://skillicons.dev/icons?i=sqlite)](sqlite)
 [![My Skills](https://skillicons.dev/icons?i=vscode)](vscode)
 [![My Skills](https://skillicons.dev/icons?i=anaconda)](anaconda)
+
+## Featured Areas
+
+### Audit Automation
+
+✅ Deployed Audit Automation Platform
+
+✅ Automated Audit Report Generation
+
+✅ Revenue Assurance Automation Platform
+
+✅ Compliance Analytics
+
+---
+
+### Data Analytics
+
+✅ Python (Pandas, NumPy)
+
+✅ SQL & Oracle Analytics
+
+✅ Data Visualization
+
+✅ Risk & Audit Analytics
+
+---
+
+### Linux & DevOps
+
+✅ Ubuntu Administration
+
+✅ Nginx Deployment
+
+✅ SSH & Networking
+
+✅ Docker Fundamentals
+
+✅ React Application Deployment
+
+---
+
+### Professional Background
+
+- CPA (K)
+- CIA
+- MSc Finance & Investment
+- Internal Audit Manager

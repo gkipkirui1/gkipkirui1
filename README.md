@@ -4,7 +4,7 @@
 
 **Data Scientist | Internal Audit Manager | Revenue Assurance Expert**
 
-I am an Internal Audit Manager and CPA focused on combining Audit, Revenue Assurance, Data Analytics, Python Automation, Linux Administration and Cloud Technologies to improve audit efficiency, risk monitoring and reporting.
+I am an Internal Audit Manager in a Tier 1 Bank in Kenya, focused on combining Audit, Revenue Assurance, Data Analytics, Python Automation, Linux Administration and Cloud Technologies to improve audit efficiency, risk monitoring and reporting.
 
 Current focus:
 - Python Automation
